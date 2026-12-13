@@ -8,6 +8,6 @@ Everyone hears the advice: sleep more, move more, watch your weight. I used the 
 
 ## Links
 
-- [Project page](https://burhanzafar1.github.io/CS-Final-Project/final-project/) (start here)
-- [Data](https://github.com/BurhanZafar1/CS-Final-Project/tree/main/final-project/data) · [Charts](https://github.com/BurhanZafar1/CS-Final-Project/tree/main/final-project/figures)
-- [Project README](https://github.com/BurhanZafar1/CS-Final-Project/blob/main/final-project/README.md) with the findings, file list and how to rerun it
+- [Project page](https://burhanzafar1.github.io/cs-final-project-last-draft/final-project/) (start here)
+- [Data](https://github.com/BurhanZafar1/cs-final-project-last-draft/tree/main/final-project/data) · [Charts](https://github.com/BurhanZafar1/cs-final-project-last-draft/tree/main/final-project/figures)
+- [Project README](https://github.com/BurhanZafar1/cs-final-project-last-draft/blob/main/final-project/README.md) with the findings, file list and how to rerun it
