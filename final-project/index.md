@@ -6,7 +6,7 @@ title: Sleep, Exercise, Weight and Blood Sugar
 
 *By Burhan Zafar · CS/Math 215 Final Project · December 2026*
 
-[← Back to home](../) · [Code and data on GitHub](https://github.com/BurhanZafar1/CS-Final-Project/tree/main/final-project)
+[← Back to home](../) · [Code and data on GitHub](https://github.com/BurhanZafar1/cs-final-project-last-draft/tree/main/final-project)
 
 ---
 
