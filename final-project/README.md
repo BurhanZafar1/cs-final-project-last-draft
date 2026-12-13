@@ -4,7 +4,7 @@
 
 How are sleep, physical activity, body weight and blood sugar connected in U.S. adults? I used the CDC's NHANES 2017–2018 survey (4,797 adults after cleaning) to find out.
 
-- **Project page (general audience):** https://burhanzafar1.github.io/CS-Final-Project/final-project/
+- **Project page (general audience):** https://burhanzafar1.github.io/cs-final-project-last-draft/final-project/
 - **Notebook (full analysis):** submitted separately
 
 ## Questions
@@ -54,8 +54,8 @@ All results are for U.S. adults aged 20+ in 2017–2018, are cross-sectional (as
 
 The notebook is submitted separately. To rerun it, put `Final_Project_Burhan.ipynb` in this `final-project` folder, next to `data/`:
 ```
-git clone https://github.com/BurhanZafar1/CS-Final-Project.git
-cd CS-Final-Project/final-project
+git clone https://github.com/BurhanZafar1/cs-final-project-last-draft.git
+cd cs-final-project-last-draft/final-project
 pip install pandas numpy scipy matplotlib seaborn statsmodels patsy requests jupyter
 jupyter notebook Final_Project_Burhan.ipynb
 ```
